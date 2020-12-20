@@ -1,0 +1,465 @@
+#loader {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.75) url(/assets/images/loading2.gif) no-repeat center center;
+    z-index: 10000;
+  }
+body{
+    padding: 0 !important;
+}
+.bg1 {
+    background: url('/assets/images/backgrounds/BG 1.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg2 {
+    background: url('/assets/images/backgrounds/BG 2.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg3 {
+    background: url('/assets/images/backgrounds/BG 3.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg4 {
+    background: url('/assets/images/backgrounds/BG 4.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg5 {
+    background: url('/assets/images/backgrounds/BG 5.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg6 {
+    background: url('/assets/images/backgrounds/BG 6.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg7 {
+    background: url('/assets/images/backgrounds/BG 7.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg8 {
+    background: url('/assets/images/backgrounds/BG 8.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+.bg9 {
+    background: url('/assets/images/backgrounds/BG 9.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg10 {
+    background: url('/assets/images/backgrounds/BG 10.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg11 {
+    background: url('/assets/images/backgrounds/BG 11.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+.bg12 {
+    background: url('/assets/images/backgrounds/BG 12.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+@media only screen and (max-width: 736px) {
+
+    .bg3 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 1.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+    .bg4 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 2.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+    .bg5 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 3.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+    .bg6 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 4.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+    .bg7 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 5.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+    .bg8 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 6.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+    .bg9 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 7.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+    .bg10 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 8.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+    .bg11 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 9.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+    .bg12 {
+        background: url('/assets/images/backgrounds/mobile/Artboard 10.png') no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        background-size: cover;
+        -o-background-size: cover;
+    }
+
+}
+
+
+.result {
+    background: url('/assets/images/background_result.png') no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+.shadow {
+    box-shadow: none !important;
+}
+
+.bg-light {
+    background-color: transparent !important;
+}
+/*Notification alert*/
+.myadmin-alert {
+    border-radius: 0px;
+    color: #fff;
+    padding: 12px 30px 12px 12px;
+    position: relative;
+    text-align: left;
+  }
+  .myadmin-alert a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  .myadmin-alert h4 {
+    color: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0;
+  }
+  .myadmin-alert .img {
+    border-radius: 3px;
+    height: 40px;
+    left: 12px;
+    position: absolute;
+    top: 12px;
+    width: 40px;
+  }
+  .myadmin-alert-img {
+    min-height: 64px;
+    padding-left: 65px;
+  }
+  .myadmin-alert-icon {
+    padding-left: 20px;
+  }
+  .myadmin-alert-icon i {
+    padding-right: 10px;
+  }
+  .myadmin-alert .closed {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 20px;
+    font-weight: 500;
+    padding: 4px;
+    position: absolute;
+    right: 3px;
+    text-decoration: none;
+    top: 0;
+  }
+  .myadmin-alert .closed:hover {
+    color: #fff;
+  }
+  .myadmin-alert-click {
+    cursor: pointer;
+    padding-right: 12px;
+  }
+  .myadmin-alert .primary {
+    background: rgba(0, 0, 0, 0.4) none repeat scroll 0 0;
+    border: medium none;
+    border-radius: 3px;
+    color: inherit;
+    outline: 0 none;
+    padding: 4px 10px;
+  }
+  .myadmin-alert .cancel {
+    background: rgba(255, 255, 255, 0.4) none repeat scroll 0 0;
+    border: medium none;
+    border-radius: 3px;
+    color: rgba(0, 0, 0, 0.8);
+    outline: 0 none;
+    padding: 4px 10px;
+  }
+  .myadmin-alert .primary:hover,
+  .myadmin-alert .cancel:hover {
+    opacity: 0.9;
+  }
+  .myadmin-alert-top,
+  .myadmin-alert-bottom,
+  .myadmin-alert-top-left,
+  .myadmin-alert-top-right,
+  .myadmin-alert-bottom-left,
+  .myadmin-alert-bottom-right,
+  .myadmin-alert-fullscreen {
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.1);
+    display: none;
+    position: fixed;
+    z-index: 1000;
+  }
+  .myadmin-alert-top {
+    left: 0;
+    right: 0;
+    top: 0;
+  }
+  .myadmin-alert-bottom {
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+  .myadmin-alert-top-left {
+    left: 20px;
+    top: 80px;
+  }
+  .myadmin-alert-top-right {
+    right: 20px;
+    top: 80px;
+  }
+  .myadmin-alert-bottom-left {
+    bottom: 20px;
+    left: 20px;
+  }
+  .myadmin-alert-bottom-right {
+    bottom: 20px;
+    right: 20px;
+  }
+  .myadmin-alert-fullsize {
+    left: 50%;
+    margin: -20px;
+    top: 50%;
+  }
+  .alert-custom {
+    background: #2cabe3;
+    color: #ffffff;
+    border-color: #2cabe3;
+  }
+  .alert-inverse {
+    background: #4c5667;
+    color: #ffffff;
+    border-color: #4c5667;
+  }
+  .alert-success {
+    background: #53e69d;
+    color: #ffffff;
+    border-color: #53e69d;
+  }
+  .alert-dark {
+    background: #313131;
+    color: #ffffff;
+    border-color: #313131;
+  }
+  .alert-warning {
+    background: #ffc36d;
+    color: #ffffff;
+    border-color: #ffc36d;
+  }
+  .alert-danger {
+    background: #ff7676;
+    color: #ffffff;
+    border-color: #ff7676;
+  }
+  .alert-primary {
+    background: #707cd2;
+    color: #ffffff;
+    border-color: #707cd2;
+  }
+  .alert-info {
+    background: #2cabe3;
+    color: #ffffff;
+    border-color: #2cabe3;
+  }
+  .alert-info .closed {
+    color: inherit;
+  }
+  .alert-info a.closed:hover {
+    color: inherit;
+  }
+
+  .close-button{
+    background: #026088 !important;
+    border-radius: 60px !important;
+    color: #ffffff !important;
+    font-size: 25px !important;
+    margin-right: 20px;
+    margin-top: 20px;
+  }
+
+.right-side-toggle {
+  position: relative;
+}
+.right-side-toggle i {
+  -webkit-transition-property: -webkit-transform;
+  -webkit-transition-duration: 1s;
+  -moz-transition-property: -moz-transform;
+  -moz-transition-duration: 1s;
+  transition-property: transform;
+  transition-duration: 1s;
+  -webkit-animation-name: rotate;
+  -webkit-animation-duration: 2s;
+  -webkit-animation-iteration-count: infinite;
+  -webkit-animation-timing-function: linear;
+  -moz-animation-name: rotate;
+  -moz-animation-duration: 2s;
+  -moz-animation-iteration-count: infinite;
+  -moz-animation-timing-function: linear;
+  animation-name: rotate;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  position: absolute;
+  top: 7px;
+  left: 8px;
+}
+.right-sidebar {
+  position: fixed;
+  right: -240px;
+  width: 240px;
+  display: none;
+  z-index: 1200;
+  background: #ffffff;
+  top: 0px;
+  height: 100%;
+  box-shadow: 5px 1px 40px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+.right-sidebar .rpanel-title {
+  display: block;
+  padding: 21px;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 13px;
+  background: #2cabe3;
+}
+.right-sidebar .rpanel-title span {
+  float: right;
+  cursor: pointer;
+  font-size: 11px;
+}
+.right-sidebar .rpanel-title span:hover {
+  color: #263238;
+}
+.right-sidebar .r-panel-body {
+  padding: 20px;
+}
+.right-sidebar .r-panel-body ul {
+  margin: 0px;
+  padding: 0px;
+}
+.right-sidebar .r-panel-body ul li {
+  list-style: none;
+  padding: 5px 0;
+}
+.shw-rside {
+  right: 0px;
+  width: 240px;
+  display: block;
+}
+.right-side-a {
+    color: rgb(5, 2, 2);
+    font-size: 13px;
+    text-transform: uppercase;
+    overflow: hidden;
+    padding: 10px 22px 10px 15px;
+    position: relative;
+    text-decoration: none;
+    width: 100%;
+    display: block;
+    outline: none;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+}
